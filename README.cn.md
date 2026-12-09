@@ -47,7 +47,7 @@ x install kube-no-trouble
 
 ## 流行度
 
-- **Star**: 3,700 · **Fork**: 174 · **开放 issue**: 176 · **贡献者**: 18
+- **Star**: 3,702 · **Fork**: 174 · **开放 issue**: 176 · **贡献者**: 18
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install kube-no-trouble
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 0 | 0 | 3 | 1 | 0 | 0 |
-| last720d | 2024-12-18 | 2 | 2 | 4 | 8 | 0 | 5 |
+| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 0 | 0 | 3 | 1 | 0 | 0 |
+| last720d | 2024-12-19 | 2 | 1 | 4 | 8 | 0 | 5 |
 
 ## Release 资产
 
@@ -74,15 +74,6 @@ x install kube-no-trouble
 | [kubent-0.7.3-linux-arm64.tar.gz](https://github.com/doitintl/kube-no-trouble/releases/download/0.7.3/kubent-0.7.3-linux-arm64.tar.gz) | 11.9 MiB | `native/linux/arm64` |
 | [kubent-0.7.3-windows-amd64.tar.gz](https://github.com/doitintl/kube-no-trouble/releases/download/0.7.3/kubent-0.7.3-windows-amd64.tar.gz) | 13.6 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kube-no-trouble) 上共有 **6** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Alpine edge | `0.7.3` | ✅ latest |
-| openSUSE Tumbleweed | `0.7.3` | ✅ latest |
-
 ## 改进这些数据
 
 kube-no-trouble 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kube-no-trouble` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -92,4 +83,4 @@ kube-no-trouble 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:30:03Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:32:13Z._
