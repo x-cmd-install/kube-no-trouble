@@ -20,7 +20,7 @@
     - kube-no-trouble-debugsource
   visiblename: kube-no-trouble
   version: 0.7.3
-  origversion: 0.7.3-1.9
+  origversion: 0.7.3-1.10
   status: newest
   summary: Easily check your cluster for use of deprecated APIs
   licenses:
