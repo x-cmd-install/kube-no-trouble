@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 0 | 0 | 1 | 1 | 0 | 0 |
-| last720d | 2024-12-31 | 1 | 0 | 2 | 8 | 0 | 1 |
+| 30d | 2026-11-22 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-23 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-23 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-25 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 360d | 2025-12-27 | 0 | 0 | 1 | 1 | 0 | 0 |
+| last720d | 2025-01-01 | 1 | 0 | 2 | 8 | 0 | 1 |
 
 ## Release assets
 
@@ -74,6 +74,15 @@ Lowest-scoring checks:
 | [kubent-0.7.3-linux-arm64.tar.gz](https://github.com/doitintl/kube-no-trouble/releases/download/0.7.3/kubent-0.7.3-linux-arm64.tar.gz) | 11.9 MiB | `native/linux/arm64` |
 | [kubent-0.7.3-windows-amd64.tar.gz](https://github.com/doitintl/kube-no-trouble/releases/download/0.7.3/kubent-0.7.3-windows-amd64.tar.gz) | 13.6 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/kube-no-trouble). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Alpine edge | `0.7.3` | ✅ latest |
+| openSUSE Tumbleweed | `0.7.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kube-no-trouble lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kube-no-trouble` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -83,4 +92,4 @@ Install metadata for kube-no-trouble lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:23:31Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:39:40Z._
